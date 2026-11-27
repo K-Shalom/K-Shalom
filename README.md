@@ -113,7 +113,7 @@ A digital football transfer management platform designed to connect football clu
 - Digital transfer certificates
 - QR code verification
 
-🔗 [View Repository](https://github.com/K-Shalom/onlinetransfer)
+🔗 [View Repository](https://github.com/K-Shalom/OPTW)
 
 ---
 
